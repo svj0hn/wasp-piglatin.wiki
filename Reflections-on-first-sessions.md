@@ -17,3 +17,13 @@ Test-driven development, which was new to some of us, was tried and seems to hel
 Sometimes, either due to mistakes or experimentation, bad commits were pushed to the master branch, and how to revert these was not immediately apparent (as it is not a feature in GitHub's web UI).
 
 Overall, we felt that with small commit sizes and close physical proximity of each other that the overhead of these methods was larger than the gains, but we can certainly appreciate their benefits when working on larger projects, where we aren't constantly within earshot of each other.
+
+#Iteration 3
+
+Initially we had some different views on the code-conventions to be used, but that settled after some time. 
+
+The working on feature branches, rather than directly towards the master branch has clearly proven good since (as said above) mistakes can be (and has been) made. 
+
+Hence, having another set of eyes evaluating the code before merging via the review process has indeed caught some bugs. Valuable has also been that this review process has also allowed the reviewers to propose algorithm improvements, where the proposed implementation indeed passed all the tests, but the algortithm design was still flawed due to lacking test coverage etc.
+
+So, in summation, it all went well, and we clearly see the banefit of reviewing each others code for the sake of quality.
