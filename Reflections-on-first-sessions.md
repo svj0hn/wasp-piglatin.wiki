@@ -26,4 +26,4 @@ The working on feature branches, rather than directly towards the master branch 
 
 Hence, having another set of eyes evaluating the code before merging via the review process has indeed caught some bugs. Valuable has also been that this review process has also allowed the reviewers to propose algorithm improvements, where the proposed implementation indeed passed all the tests, but the algortithm design was still flawed due to lacking test coverage etc.
 
-So, in summation, it all went well, and we clearly see the banefit of reviewing each others code for the sake of quality.
+So, in summation, it all went well, and we clearly see the benefit of reviewing each others' code for the sake of quality.
