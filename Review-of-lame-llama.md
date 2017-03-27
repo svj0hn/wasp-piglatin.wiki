@@ -6,7 +6,7 @@ It is a little difficult to execute the code, since all required steps were not 
 
 The project was written in Python instead of the suggested Java. This is fine, but a little extra work for the ones who do not have Python installed. The project isn't about pig latin, it's about rhyming. 
 
-In the code I focused on the main function rhyme_thyme(). It was hard to follow and a little messy, so I proposed some cleanups and some more efficient code. I also added some comments but I don't know if they are correct. Please have a look.
+In the code I focused on the main function rhyme_thyme(). It was hard to follow and a little messy, so I proposed some cleanups and some more efficient code. I also added some comments but I don't know if they are correct. Please have a look. See Andreas' comments for motivations. 
 
 https://github.com/larsvens/lame-llama/pull/10
 
