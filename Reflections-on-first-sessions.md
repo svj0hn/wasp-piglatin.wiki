@@ -34,3 +34,14 @@ So, in summation, it all went well, and we clearly see the benefit of reviewing 
 
 
 Written by Andreas, with input from the others
+
+## Iteration 4
+
+Adding Travis CI support was very simple once we got around to it. While it didn't change the workflow for the one making commits (as we ran tests locally before pushing anyway), it was nice for the other participants to see at a glance that everything seems to work, without having to clone and test it manually every time. It also provided quick feedback when doing merges and conflict resolution directly on GitHub.
+
+Reviewing the other team's product took an unnecessary amount of time due to the fact that they had chosen to use another language (Python), with the different tools that came with it, and had created an application that was dependent on external resources that had to be downloaded and installed (NLTK Corpus). The readme provided didn't really cover all of it, but that may partly be because we ran on a different OS than the other team.
+
+In addition to this, our teams weren't really synced, which caused some confusion, as their test suite didn't pass in the version we had access to. 
+
+
+Written by John with input from the others
